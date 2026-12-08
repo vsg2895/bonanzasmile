@@ -140,7 +140,7 @@ export default function NewsletterForm({
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder={COPY.newsletter.placeholder}
-            aria-label={COPY.newsletter.placeholder}
+            aria-label={COPY.newsletter.emailLabel}
             autoComplete="email"
             // WHITE and borderless, as the mockup draws it — the field sits
             // on the coral band, where its own fill is what separates it, and
